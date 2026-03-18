@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyi
+*.egg-info/
+dist/
+.build/
+uv.lock
+
+# Built frontend assets
+src/dlt_monitor/__dist__/
+
+# Node
+node_modules/
+bun.lock
+
+# IDE
+.vscode/
+.idea/
+
+# Environment
+.env
+
+# Databricks
+.databricks/
