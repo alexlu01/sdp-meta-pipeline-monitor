@@ -2,8 +2,6 @@
 
 Real-time observability dashboard for [SDP-Meta](https://github.com/databrickslabs/dlt-meta) (formerly DLT-Meta) pipelines, deployed as a Databricks App backed by Lakebase (Databricks Database).
 
-![Dashboard](docs/dashboard-preview.png)
-
 ## Features
 
 - **Pipeline overview** — status, table completion, total runtime, restart count per pipeline
